@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TwinChat - Video Chat App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 class="logo-heading">📹 TwinChat</h1>
+  </header>
+
+  <div class="container">
+    <div class="video-section">
+      <video id="localVideo" autoplay muted></video>
+      <video id="remoteVideo" autoplay></video>
+    </div>
+
+    <div class="controls-chat">
+      <div class="controls">
+        <button id="startBtn">🎥 Start</button>
+        <button id="stopBtn">🛑 Stop</button>
+      </div>
+
+      <div class="chat">
+        <div class="chat-header">
+          <span>🧑‍🤝‍🧑 Chat</span>
+          <div class="chat-options">
+            <label>Gender:
+              <select>
+                <option>Any</option>
+                <option>Male</option>
+                <option>Female</option>
+              </select>
+            </label>
+            <label>Location:
+              <select>
+                <option>All</option>
+                <option>India</option>
+                <option>USA</option>
+              </select>
+            </label>
+            <label>
+              <input type="checkbox" checked /> 🎵 Sound
+            </label>
+          </div>
+        </div>
+
+        <div class="chat-box" id="chatBox"></div>
+
+        <div class="chat-input">
+          <input type="text" id="messageInput" placeholder="Type message..." />
+          <button id="sendBtn">Send</button>
+        </div>
+
+        <div class="history">
+          <h4>🗂️ Chat History</h4>
+          <div id="historyContent">No messages yet.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
